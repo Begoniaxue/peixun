@@ -228,12 +228,12 @@ CREATE TABLE hour_consumption (
 
 -- 管理员账号 (密码: admin123)
 INSERT INTO sys_user (username, password, real_name, phone, role) VALUES
-('admin', '$2a$10$N.zmdr9k7uOCQb376NoUnuTJ8iAt6Z5EHsM8lE9lBOsl7iKTVKIUi', '系统管理员', '13800000000', 'ADMIN');
+('admin', '$2a$10$aQ3L7cm.ykA5U40yXgMk..cIWulwIAhW52niEcMK5fLm0qFwp9j/i', '系统管理员', '13800000000', 'ADMIN');
 
 -- 教师账号 (密码: 123456)
 INSERT INTO sys_user (username, password, real_name, phone, role) VALUES
-('teacher01', '$2a$10$N.zmdr9k7uOCQb376NoUnuTJ8iAt6Z5EHsM8lE9lBOsl7iKTVKIUi', '张老师', '13800000001', 'TEACHER'),
-('teacher02', '$2a$10$N.zmdr9k7uOCQb376NoUnuTJ8iAt6Z5EHsM8lE9lBOsl7iKTVKIUi', '李老师', '13800000002', 'TEACHER');
+('teacher01', '$2a$10$I2vxEH0q6nzQuPYB7rR8uOF8DocYk5zqDuqGzfuOSMrCOd//9TJTm', '张老师', '13800000001', 'TEACHER'),
+('teacher02', '$2a$10$I2vxEH0q6nzQuPYB7rR8uOF8DocYk5zqDuqGzfuOSMrCOd//9TJTm', '李老师', '13800000002', 'TEACHER');
 
 -- 示例教室
 INSERT INTO classroom (name, capacity, location, equipment) VALUES

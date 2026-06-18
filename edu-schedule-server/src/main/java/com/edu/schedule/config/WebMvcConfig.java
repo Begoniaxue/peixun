@@ -28,7 +28,7 @@ public class WebMvcConfig implements WebMvcConfigurer {
                 // 拦截所有路径
                 .addPathPatterns("/**")
                 // 排除认证相关路径
-                .excludePathPatterns("/auth/**")
+                .excludePathPatterns("/api/auth/**")
                 // 排除Swagger文档相关路径
                 .excludePathPatterns(
                         "/doc.html",
