@@ -38,6 +38,7 @@ com/edu/schedule/controller/StudentController.class
 com/edu/schedule/service/impl/AttendanceServiceImpl.class
 com/edu/schedule/common/JwtUtil.class
 com/edu/schedule/service/impl/TeacherServiceImpl.class
+com/edu/schedule/config/MetaObjectHandlerConfig.class
 com/edu/schedule/controller/TeacherController.class
 com/edu/schedule/service/impl/ScheduleServiceImpl.class
 com/edu/schedule/dto/ScheduleDTO.class

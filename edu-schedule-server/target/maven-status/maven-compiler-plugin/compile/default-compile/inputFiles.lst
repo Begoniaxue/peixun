@@ -7,6 +7,7 @@
 /Users/a1234/Documents/trae_projects/peixun2/edu-schedule-server/src/main/java/com/edu/schedule/common/Result.java
 /Users/a1234/Documents/trae_projects/peixun2/edu-schedule-server/src/main/java/com/edu/schedule/config/CorsConfig.java
 /Users/a1234/Documents/trae_projects/peixun2/edu-schedule-server/src/main/java/com/edu/schedule/config/Knife4jConfig.java
+/Users/a1234/Documents/trae_projects/peixun2/edu-schedule-server/src/main/java/com/edu/schedule/config/MetaObjectHandlerConfig.java
 /Users/a1234/Documents/trae_projects/peixun2/edu-schedule-server/src/main/java/com/edu/schedule/config/MybatisPlusConfig.java
 /Users/a1234/Documents/trae_projects/peixun2/edu-schedule-server/src/main/java/com/edu/schedule/config/WebMvcConfig.java
 /Users/a1234/Documents/trae_projects/peixun2/edu-schedule-server/src/main/java/com/edu/schedule/controller/AttendanceController.java
