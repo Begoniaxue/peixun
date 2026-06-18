@@ -50,10 +50,16 @@ async function handleLogin() {
   try {
     const res = await login(form)
     userStore.setToken(res.data.token)
-    userStore.setUserInfo(res.data.user)
-    userStore.setRole(res.data.user.role)
+    const user = {
+      userId: res.data.userId,
+      username: res.data.username,
+      realName: res.data.realName,
+      role: res.data.role
+    }
+    userStore.setUserInfo(user)
+    userStore.setRole(res.data.role)
     ElMessage.success('登录成功')
-    router.push(res.data.user.role === 'admin' ? '/admin' : '/teacher')
+    router.push(res.data.role === 'ADMIN' ? '/admin' : '/teacher')
   } catch {
     // error handled by interceptor
   } finally {

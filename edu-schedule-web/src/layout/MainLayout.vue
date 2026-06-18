@@ -12,7 +12,7 @@
         text-color="#bfcbd9"
         active-text-color="#409eff"
       >
-        <template v-if="userStore.role === 'admin'">
+        <template v-if="userStore.role === 'ADMIN'">
           <el-menu-item index="/admin/course">
             <el-icon><Reading /></el-icon>
             <template #title>课程管理</template>
@@ -73,7 +73,7 @@
           <Expand v-else />
         </el-icon>
         <div class="header-right">
-          <span class="username">{{ userStore.userInfo.name || '用户' }}</span>
+          <span class="username">{{ userStore.userInfo.realName || '用户' }}</span>
           <el-button type="danger" text @click="handleLogout">退出登录</el-button>
         </div>
       </el-header>

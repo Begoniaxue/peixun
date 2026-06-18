@@ -25,13 +25,13 @@ request.interceptors.response.use(
   (response) => {
     const res = response.data
     if (res.code !== 200) {
-      ElMessage.error(res.message || '请求失败')
+      ElMessage.error(res.msg || '请求失败')
       if (res.code === 401) {
         const userStore = useUserStore()
         userStore.logout()
         router.push('/')
       }
-      return Promise.reject(new Error(res.message || '请求失败'))
+      return Promise.reject(new Error(res.msg || '请求失败'))
     }
     return res
   },

@@ -10,7 +10,7 @@ const routes = [
   {
     path: '/admin',
     component: () => import('../layout/MainLayout.vue'),
-    meta: { role: 'admin' },
+    meta: { role: 'ADMIN' },
     children: [
       { path: '', redirect: '/admin/course' },
       { path: 'course', name: 'AdminCourse', component: () => import('../views/admin/Course.vue') },
@@ -25,7 +25,7 @@ const routes = [
   {
     path: '/teacher',
     component: () => import('../layout/MainLayout.vue'),
-    meta: { role: 'teacher' },
+    meta: { role: 'TEACHER' },
     children: [
       { path: '', redirect: '/teacher/my-schedule' },
       { path: 'my-schedule', name: 'TeacherMySchedule', component: () => import('../views/teacher/MySchedule.vue') },

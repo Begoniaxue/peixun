@@ -5,5 +5,5 @@ export function login(data) {
 }
 
 export function getUserInfo() {
-  return request.get('/api/auth/userinfo')
+  return request.get('/api/auth/info')
 }
